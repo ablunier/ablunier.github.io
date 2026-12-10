@@ -9,7 +9,9 @@
   },
   "scripts": {
     "serve": "lume build -s",
-    "build": "lume build"
+    "build": "lume build",
+    "lint": "biome lint",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@lumeland/core": "^1.1.0",
@@ -27,5 +29,9 @@
   },
   "volta": {
     "node": "26.15.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "typescript": "^7.0.2"
   }
 }

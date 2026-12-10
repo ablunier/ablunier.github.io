@@ -2,7 +2,7 @@ export const layout = "layouts/main.tsx";
 export const pageCss = ["/post.css"];
 
 export default ({ search, lang, title, date, children }: Lume.Data, helpers: Lume.Helpers) => {
-  const notebookPage = search.page('id=notebook lang=' + lang);
+  const notebookPage = search.page(`id=notebook lang=${lang}`);
 
   return (
     <article class="post">

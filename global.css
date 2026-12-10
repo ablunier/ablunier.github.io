@@ -236,6 +236,7 @@
     border-bottom: none;
   }
 
+  /* biome-ignore lint/style/noDescendingSpecificity: reordering the rules would change the published CSS */
   table th {
     background: var(--bg-subtle-color);
     text-align: left;

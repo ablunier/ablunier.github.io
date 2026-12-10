@@ -1,6 +1,7 @@
 export default ({ comp, search, lang, alternates, i18n }: Lume.Data & { lang: string }) => {
-  const indexPage = search.page('id=index lang=' + lang);
-  let notebookPage = search.page('id=notebook lang=' + lang);
+  // biome-ignore lint/correctness/noUnusedVariables: used by the commented-out main navigation below
+  const indexPage = search.page(`id=index lang=${lang}`);
+  let notebookPage = search.page(`id=notebook lang=${lang}`);
 
   if (!notebookPage) {
     notebookPage = search.page('id=notebook lang=en');
