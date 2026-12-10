@@ -85,15 +85,15 @@ function SocialIcon({ type }: { type: string }) {
   );
 }
 
-export default ({ mac, lang, i18n }: Lume.Data & { lang: string }) => (
+export default ({ social, lang, i18n }: Lume.Data & { lang: string }) => (
   <ul class="social-links">
     <li>
-      <a href={`mailto:${mac.careerPreferences.contact.contactMails[0]}`}>
+      <a href={`mailto:${social.email}`}>
         <span class="sr-only">{i18n[lang].send_me_an_email}</span>
         <SocialIcon type="email" />
       </a>
     </li>
-    {mac.careerPreferences.contact.publicProfiles.map((publicProfile: PublicProfile) => (
+    {social.publicProfiles.map((publicProfile: PublicProfile) => (
       <li key={publicProfile.URL}>
         <a href={publicProfile.URL} target="_blank" rel="noopener noreferrer">
           <span class="sr-only">{i18n[lang].visit_profile.replace("{type}", publicProfile.type)}</span>
