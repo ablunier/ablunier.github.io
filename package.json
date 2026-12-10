@@ -10,6 +10,7 @@
   "scripts": {
     "serve": "lume build -s",
     "build": "lume build",
+    "new": "lume run",
     "lint": "biome lint",
     "typecheck": "tsc --noEmit"
   },
