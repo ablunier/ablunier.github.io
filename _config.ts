@@ -1,13 +1,13 @@
-import lume from "lume/mod.ts";
-import favicon from "lume/plugins/favicon.ts";
-import redirects from "lume/plugins/redirects.ts";
-import jsx from "lume/plugins/jsx.ts";
-import esbuild from "lume/plugins/esbuild.ts";
-import lightningCss from "lume/plugins/lightningcss.ts";
-import date from "lume/plugins/date.ts";
+import lume from "@lumeland/lume";
+import favicon from "@lumeland/plugin-favicon";
+import redirects from "@lumeland/plugin-redirects";
+import jsx from "@lumeland/plugin-jsx";
+import esbuild from "@lumeland/plugin-esbuild";
+import lightningCss from "@lumeland/plugin-lightningcss";
+import date from "@lumeland/plugin-date";
 import { gl } from "date-fns/locale/gl";
 import { enGB as en } from "date-fns/locale/en-GB";
-import multilanguage from "lume/plugins/multilanguage.ts";
+import multilanguage from "@lumeland/plugin-multilanguage";
 
 const site = lume();
 

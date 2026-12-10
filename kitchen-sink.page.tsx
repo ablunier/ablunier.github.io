@@ -54,7 +54,7 @@ export default () => {
           <pre>
             <code>
               // This is a big code portion<br />
-              import lume from "lume/mod.ts";<br />
+              import lume from "@lumeland/lume";<br />
               const site = lume();<br />
               export default site;
             </code>
