@@ -1,6 +1,6 @@
 type PublicProfile = {
   URL: string;
-  type: "github" | "linkedin" | "Manfred" | "stackoverflow" | "xing" | "twitter" | "website" | "other";
+  type: "GitHub" | "LinkedIn" | "Manfred" | "stackoverflow" | "xing" | "twitter" | "website" | "other";
 };
 
 type Icon = {
