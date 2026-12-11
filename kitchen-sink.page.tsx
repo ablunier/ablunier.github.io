@@ -1,3 +1,6 @@
+// biome-ignore-all lint/a11y/noAmbiguousAnchorText: placeholder content on a style demo page
+// biome-ignore-all lint/a11y/useValidAnchor: placeholder content on a style demo page
+// biome-ignore-all lint/a11y/noRedundantAlt: placeholder content on a style demo page
 export const id = "kitchen-sink";
 export const lang = "en";
 export const title = "Kitchen Sink";
@@ -18,6 +21,7 @@ export default () => {
   ];
 
   return (
+    // biome-ignore lint/complexity/noUselessFragments: removing it would re-indent the whole page
     <>
       <article class="mt-4">
         <h1>Kitchen Sink</h1>
@@ -53,8 +57,8 @@ export default () => {
           <small>This is small text.</small>
           <pre>
             <code>
-              // This is a big code portion<br />
-              import lume from "lume/mod.ts";<br />
+              {"// This is a big code portion"}<br />
+              import lume from "@lumeland/lume";<br />
               const site = lume();<br />
               export default site;
             </code>

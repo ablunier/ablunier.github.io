@@ -10,6 +10,7 @@ themeToggle?.addEventListener('click', (event) => {
 
   html.setAttribute('data-theme', theme);
   button.setAttribute('aria-pressed', String(isDark));
+  // biome-ignore lint/suspicious/noDocumentCookie: the Cookie Store API is not available in every supported browser
   document.cookie = `theme=${theme};path=/;max-age=31536000;SameSite=Lax`;
 });
 

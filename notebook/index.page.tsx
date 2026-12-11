@@ -12,7 +12,7 @@ export const gl = {
 };
 
 export default ({ title, description, comp, search, lang }: Lume.Data) => {
-  const posts = search.pages<Post>("notebook lang=" + lang, "date=desc");
+  const posts = search.pages<Post>(`notebook lang=${lang}`, "date=desc");
 
   return (
     <>
