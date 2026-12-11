@@ -1,6 +1,6 @@
 type PublicProfile = {
   URL: string;
-  type: "github" | "linkedin" | "manfred" | "stackoverflow" | "xing" | "twitter" | "website" | "other";
+  type: "github" | "linkedin" | "Manfred" | "stackoverflow" | "xing" | "twitter" | "website" | "other";
 };
 
 type Icon = {
@@ -101,11 +101,5 @@ export default ({ social, lang, i18n }: Lume.Data & { lang: string }) => (
         </a>
       </li>
     ))}
-    <li>
-      <a href="https://www.getmanfred.com/en/profile/adrian-p-blunier" target="_blank" rel="noopener noreferrer">
-        <span class="sr-only">{i18n[lang].visit_profile.replace("{type}", "Manfred")}</span>
-        <SocialIcon type="manfred" />
-      </a>
-    </li>
   </ul>
 );
